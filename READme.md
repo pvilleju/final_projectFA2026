@@ -5,6 +5,6 @@ A lightweight console prototype built for **CSC-154** to replace Sharpie-smudged
 ## How to Run (Python 3)
 1. Clone the repository:
    ```bash
-   git clone <c>
+   git clone <https://github.com/pvilleju/final_projectFA2026>
    cd campus-coffee-shop-sdlc
    
