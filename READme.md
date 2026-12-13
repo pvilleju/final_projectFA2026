@@ -6,5 +6,5 @@ A lightweight console prototype built for **CSC-154** to replace Sharpie-smudged
 1. Clone the repository:
    ```bash
    git clone <https://github.com/pvilleju/final_projectFA2026.git>
-   cd campus-coffee-shop-sdlc
+   cd final_projectFA2026
    
