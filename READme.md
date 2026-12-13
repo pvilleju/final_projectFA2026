@@ -16,7 +16,7 @@ Built for **CSC-154**, this console prototype replaces chaotic coffee-counter gu
 ## Features (Zero Drone Delivery Included)
 * **Customer Mode:** Browse the menu, order drinks without inventing mysterious new beverages, and receive a real order number.
 * **Barista Mode:** View active orders in chronological order and clear drinks off the queue without deciphering hieroglyphics on a wet cup.
-* **Manager Mode:** Add new drinks and prices to the menu—locked behind a top-secret PIN so a freshman cannot accidentally delete espresso from campus life.
+* **Manager Mode:** Add new drinks and prices to the menu—locked behind a top-secret PIN (It's 1234. Shhh don't tell anyone!) so a freshman cannot accidentally delete espresso from campus life.
 
 ## Project Structure
 ```text
