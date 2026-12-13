@@ -8,7 +8,7 @@ A lightweight console prototype built for **CSC-154** to replace Sharpie-smudged
    git clone <https://github.com/pvilleju/final_projectFA2026.git>
    cd final_projectFA2026
 
-# ☕ Campus Coffee Shop Digital Ordering System
+# PLEASE READ☕ Campus Coffee Shop Digital Ordering System
 *Rescuing innocent baristas from dying Sharpies and damp, illegible paper cups since 2026.*
 
 Built for **CSC-154**, this console prototype replaces chaotic coffee-counter guesswork with a structured digital queue for sleep-deprived students, overworked baristas, and one overly caffeinated shop manager.
