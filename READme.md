@@ -6,7 +6,7 @@
    ```bash
    python3 src/JSmith_coffee_shop.py
    or
-   python src/JSmith_coffee_shop.py
+   python src/JSmith_coffee_shop.py (for Windows)
 
 # PLEASE READ☕ Campus Coffee Shop Digital Ordering System
 *Rescuing innocent baristas from dying Sharpies and damp, illegible paper cups since 2026.*
