@@ -3,6 +3,10 @@
    ```bash
    git clone <https://github.com/pvilleju/final_projectFA2026.git>
    cd final_projectFA2026
+   ```bash
+   python3 src/coffee_shop.py
+   or
+   python src/coffee_shop.py
 
 # PLEASE READ☕ Campus Coffee Shop Digital Ordering System
 *Rescuing innocent baristas from dying Sharpies and damp, illegible paper cups since 2026.*
